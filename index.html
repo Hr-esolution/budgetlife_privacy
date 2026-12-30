@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Politique de confidentialité de BudgetLife : une application de gestion financière personnelle et familiale conçue pour fonctionner hors ligne, avec des données conservées localement sur votre appareil.">
+  <meta name="robots" content="index,follow">
+  <title>Politique de confidentialité | BudgetLife</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #F4F7F8;
+      --card: #FFFFFF;
+      --teal: #167C80;
+      --deep: #102D35;
+      --ink: #17252B;
+      --muted: #52656B;
+      --line: #E1E9EA;
+      --soft: #EAF4F3;
+      --shadow: 0 12px 36px rgba(16, 45, 53, .07);
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--teal); text-underline-offset: 3px; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #E0A72E; outline-offset: 3px; }
+    .shell { width: min(960px, calc(100% - 36px)); margin: 0 auto; }
+    header { padding: 48px 0 26px; }
+    .brand-row { display: flex; align-items: center; gap: 12px; margin-bottom: 30px; }
+    .brand-mark {
+      display: grid; place-items: center; width: 42px; height: 42px;
+      border-radius: 13px; color: #fff; background: var(--teal);
+      font-size: 20px; font-weight: 800; letter-spacing: -1px;
+    }
+    .brand-name { color: var(--deep); font-size: 19px; font-weight: 800; letter-spacing: -.5px; }
+    .eyebrow { margin: 0 0 10px; color: var(--teal); font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 780px; margin: 0; color: var(--deep); font-size: clamp(2rem, 5vw, 3.55rem); line-height: 1.12; letter-spacing: -.055em; }
+    .intro { max-width: 690px; margin: 18px 0 0; color: var(--muted); font-size: clamp(1rem, 2vw, 1.13rem); }
+    .language-bar {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+      margin: 28px 0 0; padding: 7px; width: fit-content;
+      background: #E8EFF0; border: 1px solid #DDE7E8; border-radius: 14px;
+    }
+    .language-bar button {
+      min-width: 54px; padding: 9px 16px; border: 0; border-radius: 10px;
+      background: transparent; color: var(--deep); font: inherit; font-size: 13px;
+      font-weight: 800; cursor: pointer;
+    }
+    .language-bar button[aria-pressed="true"] { background: var(--teal); color: #fff; box-shadow: 0 3px 9px rgba(22,124,128,.2); }
+    main { padding: 8px 0 54px; }
+    .privacy-note {
+      display: flex; gap: 15px; align-items: flex-start; margin: 0 0 18px;
+      padding: 19px 22px; border: 1px solid #CFE4E2; border-radius: var(--radius);
+      background: var(--soft); color: var(--deep);
+    }
+    .privacy-note .symbol { flex: 0 0 auto; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 11px; background: #D5EBE8; color: var(--teal); font-weight: 900; }
+    .privacy-note p { margin: 0; }
+    .policy-card {
+      margin: 14px 0; padding: clamp(22px, 4vw, 34px);
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: var(--radius); box-shadow: var(--shadow);
+    }
+    .section-head { display: flex; align-items: baseline; gap: 13px; margin-bottom: 12px; }
+    .number { color: var(--teal); font-size: 12px; font-weight: 850; letter-spacing: .08em; }
+    h2 { margin: 0; color: var(--deep); font-size: 1.22rem; line-height: 1.35; letter-spacing: -.02em; }
+    p { margin: 10px 0; }
+    ul { margin: 12px 0 8px; padding-inline-start: 1.35rem; }
+    li { margin: 5px 0; padding-inline-start: 3px; }
+    strong { color: var(--deep); }
+    .contact-value { overflow-wrap: anywhere; font-weight: 750; color: var(--teal); }
+    footer { padding: 0 0 38px; color: var(--muted); font-size: .88rem; text-align: center; }
+    footer p { margin: 6px 0; }
+    [hidden] { display: none !important; }
+    html[dir="rtl"] body { font-family: Tahoma, Arial, system-ui, sans-serif; }
+    html[dir="rtl"] .brand-row { flex-direction: row; }
+    html[dir="rtl"] .section-head { flex-direction: row; }
+    html[dir="rtl"] .privacy-note { flex-direction: row; }
+    html[dir="rtl"] ul { padding-inline-start: 1.35rem; padding-inline-end: 0; }
+    html[dir="rtl"] .language-bar { direction: ltr; }
+    @media (max-width: 600px) {
+      .shell { width: min(100% - 24px, 960px); }
+      header { padding-top: 30px; }
+      .brand-row { margin-bottom: 24px; }
+      .policy-card { padding: 21px 18px; border-radius: 16px; }
+      .privacy-note { padding: 16px; border-radius: 16px; }
+      .section-head { gap: 9px; align-items: flex-start; }
+      h2 { font-size: 1.12rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="brand-row" aria-label="BudgetLife">
+      <div class="brand-mark" aria-hidden="true">B</div>
+      <div class="brand-name">BudgetLife</div>
+    </div>
+    <p class="eyebrow" data-i18n="eyebrow">Politique de confidentialité</p>
+    <h1 data-i18n="heroTitle">Votre budget. Vos données. Votre appareil.</h1>
+    <p class="intro" data-i18n="heroIntro">BudgetLife est conçue pour conserver vos informations financières sur votre appareil. L’application fonctionne hors ligne et ne transmet pas vos données financières à un serveur BudgetLife.</p>
+    <nav class="language-bar" aria-label="Choisir la langue" data-i18n-aria="languageNav">
+      <button type="button" data-lang="fr" aria-pressed="true" aria-label="Français">FR</button>
+      <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+      <button type="button" data-lang="ar" aria-pressed="false" aria-label="العربية">AR</button>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <aside class="privacy-note">
+      <div class="symbol" aria-hidden="true">✓</div>
+      <p data-i18n="callout"><strong>Conçu pour le stockage local :</strong> les informations que vous saisissez dans BudgetLife sont utilisées par l’application sur votre appareil, et non hébergées sur une infrastructure BudgetLife distante.</p>
+    </aside>
+
+    <div id="policy-fr" lang="fr">
+      <section class="policy-card">
+        <div class="section-head"><span class="number">01</span><h2>Introduction</h2></div>
+        <p>BudgetLife est une application mobile de gestion budgétaire personnelle et familiale conçue pour fonctionner entièrement hors ligne. Elle aide l’utilisateur à organiser ses finances et à suivre ses budgets directement sur son appareil.</p>
+        <p>La confidentialité et le contrôle des données sont des principes fondamentaux de BudgetLife. Cette politique décrit les informations que l’utilisateur peut enregistrer dans l’application, leur utilisation et leur conservation. En utilisant BudgetLife, vous reconnaissez avoir pris connaissance de cette politique.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">02</span><h2>Données utilisées dans l’application</h2></div>
+        <p>Selon les fonctionnalités que vous utilisez, vous pouvez saisir ou créer dans BudgetLife les catégories d’informations suivantes :</p>
+        <ul>
+          <li>profils personnels et familiaux ;</li><li>revenus et dépenses ;</li><li>catégories budgétaires et budgets mensuels ;</li><li>comptes financiers et soldes ;</li><li>informations de gestion multidevise ;</li><li>dettes, prêts et échéanciers de remboursement ;</li><li>objectifs d’épargne ;</li><li>calendrier financier et planification budgétaire ;</li><li>préférences et paramètres de l’application.</li>
+        </ul>
+        <p>Ces informations servent uniquement à fournir les fonctionnalités de BudgetLife, notamment l’organisation, le calcul et le suivi de votre budget. Elles ne sont pas collectées à des fins publicitaires ou de profilage par l’éditeur.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">03</span><h2>Stockage des données</h2></div>
+        <p>Les données que vous enregistrez dans BudgetLife sont stockées localement sur l’appareil, dans l’espace de stockage de l’application. BudgetLife utilise la base de données locale Isar pour cette conservation.</p>
+        <ul>
+          <li>aucune base de données distante BudgetLife n’est utilisée ;</li><li>aucun serveur BudgetLife ne reçoit vos données financières ;</li><li>aucune synchronisation cloud n’est proposée ;</li><li>aucune synchronisation entre plusieurs appareils n’est effectuée ;</li><li>aucun compte utilisateur ni aucune inscription ne sont nécessaires.</li>
+        </ul>
+        <p>Vos informations restent donc sous votre contrôle, sur l’appareil où elles ont été saisies. L’éditeur ne dispose pas d’une copie distante de ces données.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">04</span><h2>Absence de collecte et de suivi</h2></div>
+        <p>Dans le cadre du fonctionnement décrit par cette politique, BudgetLife ne collecte aucune donnée personnelle sur un serveur de l’éditeur. L’application :</p>
+        <ul>
+          <li>ne vend aucune donnée personnelle ou financière ;</li><li>n’intègre aucun SDK publicitaire, notamment AdMob ;</li><li>n’intègre aucun outil d’analytics ou de mesure d’audience ;</li><li>n’utilise aucun outil de suivi ou de tracking ;</li><li>ne suit pas votre activité dans d’autres applications ou sur d’autres sites web ;</li><li>ne partage pas vos informations financières avec des tiers.</li>
+        </ul>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">05</span><h2>Services externes</h2></div>
+        <p>Les fonctionnalités financières de BudgetLife ne dépendent d’aucun service externe. L’application n’utilise pas de backend, d’API distante, de service cloud, de service de synchronisation, de compte externe, de service d’analyse ni de réseau publicitaire.</p>
+        <p>Cette déclaration concerne le fonctionnement de BudgetLife. Elle ne signifie pas que l’appareil ou la plateforme de distribution n’effectue aucun traitement technique. Apple et le système d’exploitation peuvent traiter certaines informations indépendamment de BudgetLife, par exemple dans le cadre de la distribution, de la sécurité, du fonctionnement du système ou du traitement d’un achat. Ces traitements relèvent des politiques et paramètres propres à Apple et à la plateforme concernée.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">06</span><h2>Notifications</h2></div>
+        <p>Lorsque vous activez des rappels ou des échéances, BudgetLife peut utiliser les notifications locales de votre appareil. Ces notifications sont programmées et gérées sur l’appareil ; elles ne nécessitent pas l’envoi de vos données financières à un serveur BudgetLife.</p>
+        <p>Vous pouvez gérer l’autorisation et l’affichage des notifications dans les réglages de votre appareil.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">07</span><h2>Sécurité</h2></div>
+        <p>Les données BudgetLife sont conservées dans l’espace de stockage local réservé à l’application sur votre appareil. Aucun système de chiffrement spécifique des données de la base Isar n’est affirmé dans cette politique. La protection effective dépend notamment des mécanismes de sécurité du système d’exploitation et de la configuration de l’appareil.</p>
+        <p>Pour mieux protéger vos informations, nous vous recommandons de :</p>
+        <ul>
+          <li>protéger votre appareil avec un code ou un autre mécanisme de verrouillage ;</li><li>maintenir le système d’exploitation à jour ;</li><li>contrôler les paramètres et le contenu de vos sauvegardes ;</li><li>manipuler avec prudence les exports éventuels de données, qui peuvent être accessibles en dehors de l’application.</li>
+        </ul>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">08</span><h2>Conservation et suppression</h2></div>
+        <p>Vos données restent sur votre appareil tant qu’elles y sont conservées. Lorsque les fonctionnalités correspondantes sont disponibles dans l’application, vous pouvez supprimer vos informations depuis BudgetLife.</p>
+        <p>La suppression des données de l’application depuis les réglages du système peut effacer les données locales. La désinstallation peut également les supprimer, selon le fonctionnement du système d’exploitation et l’existence de sauvegardes. Le contenu éventuellement conservé dans une sauvegarde de l’appareil est soumis aux réglages et politiques du service de sauvegarde concerné.</p>
+        <p>Flaravel ne conserve aucune copie distante des données financières saisies dans BudgetLife et ne peut pas supprimer à distance les données présentes sur votre appareil.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">09</span><h2>Vie privée des enfants</h2></div>
+        <p>BudgetLife est une application de gestion financière personnelle et familiale. Elle permet notamment d’enregistrer localement des profils familiaux. Ces profils et les informations qui leur sont associées ne sont pas transmis à l’éditeur par BudgetLife.</p>
+        <p>Cette politique ne présente pas BudgetLife comme une application certifiée ou spécialement conçue pour les enfants. Les parents ou responsables légaux doivent superviser l’utilisation de l’appareil et des informations qui y sont enregistrées, conformément aux règles applicables dans leur pays.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">10</span><h2>Achat et modèle commercial</h2></div>
+        <p>BudgetLife est proposée selon un modèle d’achat unique. L’application ne propose aucun abonnement, aucun paiement récurrent intégré par l’éditeur et aucune publicité. Les données personnelles ou financières ne sont pas monétisées.</p>
+        <p>Les éventuels traitements nécessaires à la présentation, à la validation, à la facturation ou à la gestion de l’achat effectué par l’intermédiaire de l’Apple App Store sont réalisés sous la responsabilité d’Apple et sont soumis aux conditions, politiques de confidentialité et réglages d’Apple.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">11</span><h2>Modifications de cette politique</h2></div>
+        <p>Cette politique peut être mise à jour si les fonctionnalités de BudgetLife évoluent, si ses modalités de fonctionnement changent ou si les exigences légales et réglementaires applicables le nécessitent. La version publiée sur cette page constitue la version en vigueur.</p>
+        <p><strong>Dernière mise à jour :</strong> 30 décembre 2026.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">12</span><h2>Contact</h2></div>
+        <p><strong>Éditeur :</strong> Flaravel</p>
+        <p><strong>E-mail :</strong> <span class="contact-value">[CONTACT_EMAIL]</span></p>
+        <p>Remplacez cette adresse provisoire par une adresse de contact valide avant la publication de cette page et la soumission de l’application.</p>
+      </section>
+    </div>
+
+    <div id="policy-en" lang="en" hidden>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">01</span><h2>Introduction</h2></div>
+        <p>BudgetLife is a mobile application for personal and family budget management, designed to operate entirely offline. It helps users organize their finances and monitor their budgets directly on their device.</p>
+        <p>Privacy and control over data are fundamental principles of BudgetLife. This policy explains the information users may save in the application, how it is used, and how it is stored. By using BudgetLife, you acknowledge that you have read this policy.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">02</span><h2>Information used in the application</h2></div>
+        <p>Depending on the features you use, you may enter or create the following categories of information in BudgetLife:</p>
+        <ul>
+          <li>personal and family profiles;</li><li>income and expenses;</li><li>budget categories and monthly budgets;</li><li>financial accounts and balances;</li><li>multi-currency management information;</li><li>debts, loans, and repayment schedules;</li><li>savings goals;</li><li>financial calendars and budget plans;</li><li>application preferences and settings.</li>
+        </ul>
+        <p>This information is used solely to provide BudgetLife features, including organizing, calculating, and tracking your budget. The publisher does not collect it for advertising or profiling purposes.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">03</span><h2>Data storage</h2></div>
+        <p>Data you save in BudgetLife is stored locally on your device, in the application's storage area. BudgetLife uses the Isar local database for this purpose.</p>
+        <ul>
+          <li>no remote BudgetLife database is used;</li><li>no BudgetLife server receives your financial data;</li><li>no cloud synchronization is provided;</li><li>no synchronization between devices takes place;</li><li>no user account or registration is required.</li>
+        </ul>
+        <p>Your information therefore remains under your control on the device where you entered it. The publisher does not hold a remote copy of this data.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">04</span><h2>No collection or tracking</h2></div>
+        <p>As described in this policy, BudgetLife does not collect personal data on a publisher-operated server. The application:</p>
+        <ul>
+          <li>does not sell personal or financial data;</li><li>does not include advertising SDKs, including AdMob;</li><li>does not include analytics or audience-measurement tools;</li><li>does not use tracking tools;</li><li>does not track your activity in other applications or on other websites;</li><li>does not share your financial information with third parties.</li>
+        </ul>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">05</span><h2>External services</h2></div>
+        <p>BudgetLife's financial features do not depend on any external service. The application does not use a backend, remote API, cloud service, synchronization service, external account, analytics service, or advertising network.</p>
+        <p>This statement concerns the operation of BudgetLife. It does not mean that the device or distribution platform performs no technical processing. Apple and the operating system may independently process certain information, for example for distribution, security, system operation, or purchase processing. Such processing is governed by Apple's and the relevant platform's own policies and settings.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">06</span><h2>Notifications</h2></div>
+        <p>When you enable reminders or due-date alerts, BudgetLife may use your device's local notifications. These notifications are scheduled and managed on the device; they do not require your financial data to be sent to a BudgetLife server.</p>
+        <p>You can manage notification permissions and display settings in your device settings.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">07</span><h2>Security</h2></div>
+        <p>BudgetLife data is kept in the local storage area allocated to the application on your device. This policy does not claim that the Isar database data is protected by a specific encryption system. Actual protection depends, among other things, on the operating system's security mechanisms and your device configuration.</p>
+        <p>To better protect your information, we recommend that you:</p>
+        <ul>
+          <li>protect your device with a passcode or another screen-lock method;</li><li>keep your operating system up to date;</li><li>review the settings and contents of your backups;</li><li>handle any data exports carefully, as they may be accessible outside the application.</li>
+        </ul>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">08</span><h2>Retention and deletion</h2></div>
+        <p>Your data remains on your device for as long as it is stored there. Where the relevant features are available in the application, you can delete your information from within BudgetLife.</p>
+        <p>Clearing the application's data through the system settings may erase locally stored data. Uninstalling the application may also remove local data, depending on the operating system and the availability of backups. Any content retained in a device backup is subject to the settings and policies of the relevant backup service.</p>
+        <p>Flaravel does not retain a remote copy of the financial data entered in BudgetLife and cannot remotely delete data stored on your device.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">09</span><h2>Children's privacy</h2></div>
+        <p>BudgetLife is an application for personal and family financial management. It allows users, among other things, to store family profiles locally. These profiles and their associated information are not transmitted to the publisher by BudgetLife.</p>
+        <p>This policy does not describe BudgetLife as certified for children or specifically designed for children. Parents or legal guardians should supervise use of the device and the information stored on it, in accordance with the rules applicable in their country.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">10</span><h2>Purchase and business model</h2></div>
+        <p>BudgetLife is offered as a one-time purchase. The application has no subscription, no publisher-integrated recurring payment, and no advertising. Personal or financial data is not monetized.</p>
+        <p>Any processing required to present, validate, bill, or manage a purchase made through the Apple App Store is handled under Apple's responsibility and is subject to Apple's terms, privacy policies, and settings.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">11</span><h2>Changes to this policy</h2></div>
+        <p>This policy may be updated if BudgetLife's features or operating methods change, or if applicable legal or regulatory requirements make an update necessary. The version published on this page is the current version.</p>
+        <p><strong>Last updated:</strong> December 30, 2026.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">12</span><h2>Contact</h2></div>
+        <p><strong>Publisher:</strong> Flaravel</p>
+        <p><strong>Email:</strong> <span class="contact-value">[CONTACT_EMAIL]</span></p>
+        <p>Replace this placeholder with a valid contact email address before publishing this page and submitting the application.</p>
+      </section>
+    </div>
+
+    <div id="policy-ar" lang="ar" dir="rtl" hidden>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">01</span><h2>مقدمة</h2></div>
+        <p>BudgetLife هو تطبيق للهواتف المحمولة لإدارة الميزانية الشخصية والعائلية، صُمّم للعمل دون اتصال بالإنترنت بشكل كامل. يساعد التطبيق المستخدم على تنظيم شؤونه المالية ومتابعة ميزانيته مباشرةً على جهازه.</p>
+        <p>تُعد الخصوصية والتحكم في البيانات من المبادئ الأساسية لتطبيق BudgetLife. توضح هذه السياسة المعلومات التي يمكن للمستخدم حفظها في التطبيق، وكيفية استخدامها وتخزينها. باستخدامك BudgetLife، فإنك تقرّ بأنك اطّلعت على هذه السياسة.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">02</span><h2>البيانات المستخدمة داخل التطبيق</h2></div>
+        <p>بحسب الميزات التي تستخدمها، يمكنك إدخال الفئات التالية من المعلومات أو إنشاؤها داخل BudgetLife:</p>
+        <ul>
+          <li>الملفات الشخصية والعائلية؛</li><li>الدخل والمصروفات؛</li><li>فئات الميزانية والميزانيات الشهرية؛</li><li>الحسابات المالية والأرصدة؛</li><li>معلومات إدارة العملات المتعددة؛</li><li>الديون والقروض وجداول السداد؛</li><li>أهداف الادخار؛</li><li>التقويم المالي والتخطيط للميزانية؛</li><li>تفضيلات التطبيق وإعداداته.</li>
+        </ul>
+        <p>تُستخدم هذه المعلومات حصراً لتوفير وظائف BudgetLife، بما في ذلك تنظيم ميزانيتك وحسابها ومتابعتها. ولا يجمعها الناشر لأغراض الإعلان أو إنشاء الملفات التعريفية للمستخدمين.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">03</span><h2>تخزين البيانات</h2></div>
+        <p>تُخزَّن البيانات التي تحفظها في BudgetLife محلياً على جهازك، ضمن مساحة التخزين الخاصة بالتطبيق. ويستخدم BudgetLife قاعدة بيانات Isar المحلية لهذا الغرض.</p>
+        <ul>
+          <li>لا تُستخدم أي قاعدة بيانات بعيدة تابعة لـ BudgetLife؛</li><li>لا يستقبل أي خادم تابع لـ BudgetLife بياناتك المالية؛</li><li>لا تتوفر مزامنة سحابية؛</li><li>لا تتم مزامنة البيانات بين أجهزة متعددة؛</li><li>لا يلزم إنشاء حساب مستخدم أو التسجيل.</li>
+        </ul>
+        <p>وبالتالي تبقى معلوماتك تحت سيطرتك على الجهاز الذي أدخلتها عليه. ولا يحتفظ الناشر بنسخة بعيدة من هذه البيانات.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">04</span><h2>عدم جمع البيانات أو تتبّع المستخدم</h2></div>
+        <p>وفقاً لطريقة التشغيل الموضحة في هذه السياسة، لا يجمع BudgetLife بيانات شخصية على خادم يديره الناشر. كما أن التطبيق:</p>
+        <ul>
+          <li>لا يبيع أي بيانات شخصية أو مالية؛</li><li>لا يتضمن حزم SDK إعلانية، بما في ذلك AdMob؛</li><li>لا يتضمن أدوات التحليلات أو قياس الجمهور؛</li><li>لا يستخدم أدوات التتبّع؛</li><li>لا يتتبّع نشاطك في التطبيقات الأخرى أو على مواقع الويب الأخرى؛</li><li>لا يشارك معلوماتك المالية مع أطراف ثالثة.</li>
+        </ul>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">05</span><h2>الخدمات الخارجية</h2></div>
+        <p>لا تعتمد الوظائف المالية في BudgetLife على أي خدمة خارجية. فلا يستخدم التطبيق خادماً خلفياً، أو واجهة API بعيدة، أو خدمة سحابية، أو خدمة مزامنة، أو حساباً خارجياً، أو خدمة تحليلات، أو شبكة إعلانية.</p>
+        <p>ينطبق هذا التصريح على طريقة عمل BudgetLife. ولا يعني أن الجهاز أو منصة التوزيع لا يجريان أي معالجة تقنية. فقد تعالج Apple ونظام التشغيل بعض المعلومات بصورة مستقلة، على سبيل المثال لأغراض التوزيع أو الأمان أو تشغيل النظام أو معالجة عملية الشراء. وتخضع هذه المعالجات لسياسات Apple وإعداداتها والسياسات الخاصة بالمنصة المعنية.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">06</span><h2>الإشعارات</h2></div>
+        <p>عند تفعيل التذكيرات أو التنبيهات الخاصة بمواعيد الاستحقاق، قد يستخدم BudgetLife الإشعارات المحلية على جهازك. تتم جدولة هذه الإشعارات وإدارتها على الجهاز، ولا تتطلب إرسال بياناتك المالية إلى خادم تابع لـ BudgetLife.</p>
+        <p>يمكنك إدارة أذونات الإشعارات وطريقة عرضها من إعدادات جهازك.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">07</span><h2>الأمان</h2></div>
+        <p>تُحفظ بيانات BudgetLife في مساحة التخزين المحلية المخصصة للتطبيق على جهازك. ولا تدّعي هذه السياسة أن بيانات قاعدة Isar محمية بنظام تشفير محدد. وتعتمد الحماية الفعلية، من بين أمور أخرى، على آليات الأمان في نظام التشغيل وإعدادات جهازك.</p>
+        <p>للمساعدة في حماية معلوماتك، نوصيك بما يلي:</p>
+        <ul>
+          <li>حماية جهازك برمز مرور أو وسيلة أخرى لقفل الشاشة؛</li><li>الحفاظ على تحديث نظام التشغيل؛</li><li>مراجعة إعدادات النسخ الاحتياطي ومحتوى النسخ؛</li><li>التعامل بحذر مع أي ملفات تصدير للبيانات، إذ قد تصبح متاحة خارج التطبيق.</li>
+        </ul>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">08</span><h2>الاحتفاظ بالبيانات وحذفها</h2></div>
+        <p>تبقى بياناتك على جهازك ما دامت محفوظة عليه. وعندما تكون الوظائف المعنية متاحة في التطبيق، يمكنك حذف معلوماتك من داخل BudgetLife.</p>
+        <p>قد يؤدي مسح بيانات التطبيق من إعدادات النظام إلى حذف البيانات المخزنة محلياً. وقد تؤدي إزالة تثبيت التطبيق أيضاً إلى حذف البيانات المحلية، بحسب نظام التشغيل ووجود نسخ احتياطية. ويخضع أي محتوى محفوظ ضمن نسخة احتياطية للجهاز لإعدادات وسياسات خدمة النسخ الاحتياطي المعنية.</p>
+        <p>لا يحتفظ Flaravel بنسخة بعيدة من البيانات المالية التي تُدخل في BudgetLife، ولا يمكنه حذف البيانات الموجودة على جهازك عن بُعد.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">09</span><h2>خصوصية الأطفال</h2></div>
+        <p>BudgetLife تطبيق لإدارة الشؤون المالية الشخصية والعائلية. ويتيح، من بين وظائفه، حفظ ملفات تعريف أفراد العائلة محلياً. ولا يرسل BudgetLife هذه الملفات أو المعلومات المرتبطة بها إلى الناشر.</p>
+        <p>لا تصف هذه السياسة BudgetLife بأنه تطبيق معتمد للأطفال أو مصمم خصيصاً لهم. وينبغي للوالدين أو الأوصياء القانونيين الإشراف على استخدام الجهاز والمعلومات المحفوظة عليه، وفقاً للقواعد المعمول بها في بلدهم.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">10</span><h2>الشراء والنموذج التجاري</h2></div>
+        <p>يُقدَّم BudgetLife بنظام الشراء لمرة واحدة. ولا يتضمن التطبيق اشتراكاً أو دفعات متكررة مدمجة من قبل الناشر أو إعلانات. ولا تُستغل البيانات الشخصية أو المالية لتحقيق إيرادات.</p>
+        <p>تخضع أي معالجة لازمة لعرض عملية شراء تتم عبر Apple App Store أو التحقق منها أو إصدار فاتورتها أو إدارتها لمسؤولية Apple، كما تخضع لشروط Apple وسياسة الخصوصية والإعدادات الخاصة بها.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">11</span><h2>التعديلات على هذه السياسة</h2></div>
+        <p>قد يتم تحديث هذه السياسة إذا تغيرت ميزات BudgetLife أو طريقة تشغيله، أو إذا استدعت المتطلبات القانونية والتنظيمية المعمول بها ذلك. وتُعد النسخة المنشورة على هذه الصفحة هي النسخة السارية.</p>
+        <p><strong>آخر تحديث:</strong> 30 ديسمبر 2026.</p>
+      </section>
+      <section class="policy-card">
+        <div class="section-head"><span class="number">12</span><h2>التواصل</h2></div>
+        <p><strong>الناشر:</strong> Flaravel</p>
+        <p><strong>البريد الإلكتروني:</strong> <span class="contact-value" dir="ltr">[CONTACT_EMAIL]</span></p>
+        <p>يُرجى استبدال هذا النص المؤقت بعنوان بريد إلكتروني صالح للتواصل قبل نشر هذه الصفحة وتقديم التطبيق.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="shell">
+    <p data-i18n="footer">BudgetLife · Politique de confidentialité</p>
+    <p data-i18n="footerOffline">Vos données financières restent sur votre appareil.</p>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+      var copy = {
+        fr: {
+          title: "Politique de confidentialité | BudgetLife",
+          description: "Politique de confidentialité de BudgetLife : une application de gestion financière personnelle et familiale conçue pour fonctionner hors ligne, avec des données conservées localement sur votre appareil.",
+          eyebrow: "Politique de confidentialité",
+          heroTitle: "Votre budget. Vos données. Votre appareil.",
+          heroIntro: "BudgetLife est conçue pour conserver vos informations financières sur votre appareil. L’application fonctionne hors ligne et ne transmet pas vos données financières à un serveur BudgetLife.",
+          callout: "<strong>Conçu pour le stockage local :</strong> les informations que vous saisissez dans BudgetLife sont utilisées par l’application sur votre appareil, et non hébergées sur une infrastructure BudgetLife distante.",
+          languageNav: "Choisir la langue",
+          footer: "BudgetLife · Politique de confidentialité",
+          footerOffline: "Vos données financières restent sur votre appareil."
+        },
+        en: {
+          title: "Privacy Policy | BudgetLife",
+          description: "BudgetLife privacy policy: a personal and family finance app designed to work offline, with data stored locally on your device.",
+          eyebrow: "Privacy Policy",
+          heroTitle: "Your budget. Your data. Your device.",
+          heroIntro: "BudgetLife is designed to keep your financial information on your device. The app works offline and does not transmit your financial data to a BudgetLife server.",
+          callout: "<strong>Designed for local storage:</strong> information you enter in BudgetLife is used by the app on your device, not hosted on remote BudgetLife infrastructure.",
+          languageNav: "Choose language",
+          footer: "BudgetLife · Privacy Policy",
+          footerOffline: "Your financial data stays on your device."
+        },
+        ar: {
+          title: "سياسة الخصوصية | BudgetLife",
+          description: "سياسة خصوصية BudgetLife: تطبيق لإدارة الشؤون المالية الشخصية والعائلية يعمل دون اتصال، مع تخزين البيانات محلياً على جهازك.",
+          eyebrow: "سياسة الخصوصية",
+          heroTitle: "ميزانيتك. بياناتك. جهازك.",
+          heroIntro: "صُمّم BudgetLife للاحتفاظ بمعلوماتك المالية على جهازك. يعمل التطبيق دون اتصال بالإنترنت ولا يرسل بياناتك المالية إلى خادم تابع لـ BudgetLife.",
+          callout: "<strong>مصمم للتخزين المحلي:</strong> يستخدم التطبيق على جهازك المعلومات التي تدخلها في BudgetLife، ولا تُستضاف هذه المعلومات على بنية تحتية بعيدة تابعة لـ BudgetLife.",
+          languageNav: "اختيار اللغة",
+          footer: "BudgetLife · سياسة الخصوصية",
+          footerOffline: "تبقى بياناتك المالية على جهازك."
+        }
+      };
+      function setLanguage(lang) {
+        if (!copy[lang]) return;
+        var isArabic = lang === "ar";
+        document.documentElement.lang = lang;
+        document.documentElement.dir = isArabic ? "rtl" : "ltr";
+        document.title = copy[lang].title;
+        var description = document.querySelector('meta[name="description"]');
+        if (description) description.setAttribute("content", copy[lang].description);
+        document.querySelectorAll("[data-i18n]").forEach(function (node) {
+          var key = node.getAttribute("data-i18n");
+          if (copy[lang][key] !== undefined) {
+            if (key === "callout") node.innerHTML = copy[lang][key];
+            else node.textContent = copy[lang][key];
+          }
+        });
+        var nav = document.querySelector("[data-i18n-aria='languageNav']");
+        if (nav) nav.setAttribute("aria-label", copy[lang].languageNav);
+        ["fr", "en", "ar"].forEach(function (code) {
+          var panel = document.getElementById("policy-" + code);
+          if (panel) panel.hidden = code !== lang;
+          var button = document.querySelector('[data-lang="' + code + '"]');
+          if (button) button.setAttribute("aria-pressed", code === lang ? "true" : "false");
+        });
+      }
+      document.querySelectorAll("[data-lang]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          setLanguage(button.getAttribute("data-lang"));
+        });
+      });
+      setLanguage("fr");
+    }());
+  </script>
+</body>
+</html>
